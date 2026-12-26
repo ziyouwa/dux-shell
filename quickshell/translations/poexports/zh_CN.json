@@ -18,7 +18,7 @@
     "%1 (UI)": ""
   },
   "%1 (recommended)": {
-    "%1 (recommended)": ""
+    "%1 (recommended)": "%1（推荐）"
   },
   "%1 DMS bind may be overridden by config binds that come after the include.": {
     "%1 DMS bind may be overridden by config binds that come after the include.": "%1 个 Dux 绑定可能被 include 之后的配置绑定覆盖。"
@@ -36,7 +36,7 @@
     "%1 Startup Failed": "%1 启动失败"
   },
   "%1 active": {
-    "%1 active": ""
+    "%1 active": "个活动"
   },
   "%1 active session": {
     "%1 active session": "%1 个活动会话"
@@ -54,10 +54,10 @@
     "%1 already holds this screen edge": "%1 已占用此屏幕边缘"
   },
   "%1 app": {
-    "%1 app": ""
+    "%1 app": "个程序"
   },
   "%1 apps": {
-    "%1 apps": ""
+    "%1 apps": "个程序"
   },
   "%1 before": {
     "%1 before": "%1 前"
@@ -69,7 +69,7 @@
     "%1 breaking": "%1 项不兼容变更"
   },
   "%1 can use these shortcuts from any window. Change them later in Settings.": {
-    "%1 can use these shortcuts from any window. Change them later in Settings.": ""
+    "%1 can use these shortcuts from any window. Change them later in Settings.": "%1 可以从任意窗口使用这些快捷方式。稍后在设置中更改"
   },
   "%1 character": {
     "%1 character": "%1 个字符"
@@ -87,7 +87,7 @@
     "%1 connected": "已连接 %1"
   },
   "%1 cores, %2 threads": {
-    "%1 cores, %2 threads": ""
+    "%1 cores, %2 threads": "%1 核心，%2 线程"
   },
   "%1 day": {
     "%1 day": "%1 天"
@@ -108,7 +108,7 @@
     "%1 displays": "%1 个显示器"
   },
   "%1 errors, %2 warnings": {
-    "%1 errors, %2 warnings": ""
+    "%1 errors, %2 warnings": "%1 错误，%2 警告"
   },
   "%1 features": {
     "%1 features": "%1 项新功能"
@@ -120,7 +120,7 @@
     "%1 fixes": "%1 项修复"
   },
   "%1 found problems in its config.": {
-    "%1 found problems in its config.": ""
+    "%1 found problems in its config.": "发现 %1 的配置存在问题"
   },
   "%1 h %2 m left": {
     "%1 h %2 m left": "剩余 %1 小时 %2 分"
@@ -138,25 +138,25 @@
     "%1 hours": "%1 小时"
   },
   "%1 interface": {
-    "%1 interface": ""
+    "%1 interface": "%1 个界面"
   },
   "%1 interfaces": {
-    "%1 interfaces": ""
+    "%1 interfaces": "%1 个界面"
   },
   "%1 is %2 and may use a lot of memory.": {
     "%1 is %2 and may use a lot of memory.": "%1 大小为 %2，打开后可能占用大量内存。"
   },
   "%1 is active": {
-    "%1 is active": ""
+    "%1 is active": "%1 个活动的"
   },
   "%1 is already installed. Replace it?": {
-    "%1 is already installed. Replace it?": ""
+    "%1 is already installed. Replace it?": "%1 已安装，要覆盖它吗？"
   },
   "%1 is inactive": {
-    "%1 is inactive": ""
+    "%1 is inactive": "%1 个未激活的"
   },
   "%1 is not installed, so the config cannot be checked": {
-    "%1 is not installed, so the config cannot be checked": ""
+    "%1 is not installed, so the config cannot be checked": "%1 尚未安装，无法核对其配置"
   },
   "%1 is not installed. Install the package to manage the greeter.": {
     "%1 is not installed. Install the package to manage the greeter.": "%1 尚未安装。请安装该软件包以管理登录界面。"
@@ -168,7 +168,7 @@
     "%1 is running and will create duplicate Bluetooth players. Disable it with: %2": "%1 正在运行，会创建重复的蓝牙播放器。请通过以下方式停用它：%2"
   },
   "%1 is still included": {
-    "%1 is still included": ""
+    "%1 is still included": "仍然包括 %1"
   },
   "%1 issue found": {
     "%1 issue found": "发现 %1 个问题"
@@ -183,7 +183,7 @@
     "%1 jobs": "%1 个任务"
   },
   "%1 keeps your desktop running. Ending it will likely break your session. If it misbehaves, restarting it is the safer fix.": {
-    "%1 keeps your desktop running. Ending it will likely break your session. If it misbehaves, restarting it is the safer fix.": ""
+    "%1 keeps your desktop running. Ending it will likely break your session. If it misbehaves, restarting it is the safer fix.": "%1 用于保持桌面正常运行，终止它会破坏当前运行的任务。如果确定它有问题，建议重启它。"
   },
   "%1 limit reached": {
     "%1 limit reached": "%1 的使用时间已达上限"
@@ -216,13 +216,13 @@
     "%1 not found": "未找到 %1"
   },
   "%1 not removed": {
-    "%1 not removed": ""
+    "%1 not removed": "%1 未移除"
   },
   "%1 notifications": {
     "%1 notifications": "%1 条通知"
   },
   "%1 of %2 used": {
-    "%1 of %2 used": ""
+    "%1 of %2 used": "已用 %2 的 %1 "
   },
   "%1 online": {
     "%1 online": "%1 在线"
@@ -249,16 +249,16 @@
     "%1 printers": "%1 台打印机"
   },
   "%1 problems": {
-    "%1 problems": ""
+    "%1 problems": "%1 个问题"
   },
   "%1 process": {
-    "%1 process": ""
+    "%1 process": "%1 个进程"
   },
   "%1 processes": {
-    "%1 processes": ""
+    "%1 processes": "%1 个进程"
   },
   "%1 rejects this config": {
-    "%1 rejects this config": ""
+    "%1 rejects this config": "%1 拒绝该配置"
   },
   "%1 second": {
     "%1 second": "%1 秒"
@@ -267,7 +267,7 @@
     "%1 seconds": "%1 秒"
   },
   "%1 still uses it": {
-    "%1 still uses it": ""
+    "%1 still uses it": "%1 还在使用它"
   },
   "%1 tasks": {
     "%1 tasks": "%1 项任务"
@@ -282,7 +282,7 @@
     "%1 updates": "%1 个更新"
   },
   "%1 used": {
-    "%1 used": ""
+    "%1 used": "%1 已用"
   },
   "%1 variants": {
     "%1 variants": "%1 个变体"
@@ -309,7 +309,7 @@
     "%1 windows": "%1 个窗口"
   },
   "%1 years": {
-    "%1 years": ""
+    "%1 years": "% 年"
   },
   "%1 · %2": {
     "%1 · %2": ""
@@ -360,7 +360,7 @@
     "+%1 conditions": "+%1 个条件"
   },
   "0 stops the animation and saves GPU": {
-    "0 stops the animation and saves GPU": ""
+    "0 stops the animation and saves GPU": "0 停用动画效果并节约 GPU"
   },
   "1 hour before": {
     "1 hour before": "1 小时前"
@@ -369,7 +369,7 @@
     "1 notification": "1 条通知"
   },
   "1 problem": {
-    "1 problem": ""
+    "1 problem": "1 个问题"
   },
   "1 task": {
     "1 task": "1 项任务"
